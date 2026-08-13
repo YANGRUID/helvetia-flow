@@ -137,3 +137,12 @@ The test suite exercises:
 ## Security note
 
 No paid API, secret key, customer record or real financial account is used. All names, accounts, balances and transactions are fictional deterministic seed data.
+
+## License
+
+Copyright © 2026 Ruidong Yang.
+
+This project is licensed under the MIT License. See `LICENSE` for details.
+
+Third-party software, fonts, icons and starter-derived files retain their
+original licenses or terms. See `THIRD_PARTY_NOTICES.md` for details.
